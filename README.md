@@ -2,7 +2,6 @@
 
 ### A curious student developer and computer engineering student
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=kalipoy&label=Profile views&color=0e75b6&style=flat" alt="kalipoy" /> </p>
 
 - 🔭 I'm currently working on **an IoT-based home automation project**
 
