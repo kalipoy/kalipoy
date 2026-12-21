@@ -24,7 +24,6 @@ Computer engineering student exploring low-level systems, web tooling, and open-
 
 <p align="left">
   <img src="./profile/stats.svg" alt="Kalipoy GitHub Stats" height="165" />
-  <img src="./profile/top-langs.svg" alt="Kalipoy Top Languages" height="165" />
 </p>
 
 ---
