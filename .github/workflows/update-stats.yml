@@ -32,15 +32,6 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
 
-      - name: Generate pinned repo card
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: pin
-          options: username=${{ github.repository_owner }}&repo=Layak-Pakai-Kel-7&show_owner=true&theme=catppuccin_mocha
-          path: profile/pin-layak-pakai.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-          fail_on_error: true
-
       - name: Commit updated SVGs
         run: |
           git config user.name "github-actions[bot]"

@@ -20,16 +20,6 @@ Computer engineering student exploring low-level systems, web tooling, and open-
 
 ---
 
-### Public Projects
-
-<p align="left">
-  <a href="https://github.com/kalipoy/Layak-Pakai-Kel-7">
-    <img src="./profile/pin-layak-pakai.svg" alt="kalipoy/Layak-Pakai-Kel-7 repository card" />
-  </a>
-</p>
-
----
-
 ### Stats
 
 <p align="left">
